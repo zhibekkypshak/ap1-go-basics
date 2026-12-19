@@ -6,6 +6,7 @@ import (
 	"os"
 	"strings"
 
+	"github.com/zhibekkypshak/assignment1/company"
 	"github.com/zhibekkypshak/assignment1/library"
 	"github.com/zhibekkypshak/assignment1/shapes"
 )
@@ -18,6 +19,7 @@ func main() {
 		fmt.Println("\n=== Main menu ===")
 		fmt.Println("1. Library")
 		fmt.Println("2. Shapes")
+		fmt.Println("3. Company")
 		fmt.Println("0. Exit")
 		fmt.Print("Choose: ")
 
@@ -31,12 +33,15 @@ func main() {
 			library.RunMenu(reader, lib)
 		case "2":
 			shapes.RunDemo()
+		case "3":
+			company.RunDemo()
 		case "0":
 			fmt.Println("Goodbye!")
 			return
 		default:
 			fmt.Println("Invalid choice.")
 		}
+
 	}
 }
 
