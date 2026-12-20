@@ -56,7 +56,9 @@ func RunDemo() {
 	c := NewCompany()
 
 	c.AddEmployee(1, FullTimeEmployee{ID: 1, Name: "Aigerim", MonthlySalary: 450000})
-	c.AddEmployee(2, PartTimeEmployee{ID: 2, Name: "Dana", HourlyRate: 2500, HoursWorked: 60})
+	c.AddEmployee(2, PartTimeEmployee{ID: 2, Name: "Dana", HourlyRate: 3000, HoursWorked: 60})
+	c.AddEmployee(3, PartTimeEmployee{ID: 3, Name: "Aruzhan", HourlyRate: 4000, HoursWorked: 60})
+	c.AddEmployee(4, FullTimeEmployee{ID: 4, Name: "Khanzada", MonthlySalary: 420000})
 
 	if err := c.AddEmployee(2, PartTimeEmployee{ID: 2, Name: "Test", HourlyRate: 1000, HoursWorked: 10}); err != nil {
 		fmt.Println("Error:", err)
