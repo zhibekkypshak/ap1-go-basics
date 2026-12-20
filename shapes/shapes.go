@@ -61,12 +61,25 @@ func (t Triangle) Perimeter() float64 {
 	return t.SideA + t.SideB + t.SideC
 }
 
+type Hexagon struct {
+	Side float64
+}
+
+func (h Hexagon) Area() float64 {
+	return 3 * math.Sqrt(3) / 2 * h.Side * h.Side
+}
+
+func (h Hexagon) Perimeter() float64 {
+	return 6 * h.Side
+}
+
 func RunDemo() {
 	list := []Shape{
 		Rectangle{Width: 4, Height: 3},
 		Circle{Radius: 1},
 		Square{Side: 2},
 		Triangle{SideA: 3, SideB: 4, SideC: 5},
+		Hexagon{Side: 2},
 	}
 
 	for _, s := range list {
